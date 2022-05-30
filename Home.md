@@ -1,4 +1,4 @@
-This repository has some code we wrote to create figure components for the book chapter described below.
+This repository has some code we wrote to create figure components for the book chapter described below.  Click on the link at the right to see the code and figure components.
 
 # Principles and Consequences of the Initial Visual Encoding
 Brian Wandell and David Brainard

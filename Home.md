@@ -1,4 +1,9 @@
-This repository has some code we wrote to create figure components for the book chapter described below.  Click on the link at the right to see the code and figure components.
+This repository contains scripts we used to create many of the image components in this book chapter. Use the link in the right panel to see some of the code that generated figure components in the chapter.
+
+To run the scripts, you will need to have Matlab and download ISETBio onto your Matlab path.
+
+***
+
 
     Principles and Consequences of the Initial Visual Encoding 
     Wandell and Brainard

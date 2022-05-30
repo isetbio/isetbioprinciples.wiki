@@ -3,7 +3,8 @@ This repository has some code we wrote to create figure components for the book 
 # Principles and Consequences of the Initial Visual Encoding
 Brian Wandell and David Brainard
 
-In The New Handbook of Mathematical Psychology, vol. 3, Cambridge University Press.  Editor:  Greg Ashby and others
+**In The New Handbook of Mathematical Psychology**
+vol. 3, Cambridge University Press.  Editor:  Greg Ashby, Hans Colonius; Ehtibar N Dzhafarov
 
 Vision science combines ideas from physics, biology, and psychology. The language and ideas of mathematics help scientists communicate and provide an initial framing for understanding the visual system. In recent years, mathematics is often combined with computational modeling to add important realism to the mathematical formulation. Together, the mathematics and computational tools provide a realistic estimate of the initial signals that the brain analyzes to render visual judgments of (e.g. motion, depth, and color). This chapter first traces the calculations from the representation of the light signal, to how that signal is transformed by the lens to the retinal
 image, and then how the image is converted into cone photoreceptor excitations. The central steps in the initial encoding rely heavily on linear systems theory and the mathematics of signal-dependent noise. We then describe computational methods that add more realism to the description of how light is encoded by cone excitations. Finally, we describe the mathematical formulation of the ideal observer that uses all the encoded information to perform a visual discrimination task, and Bayesian methods that combine prior information and sensory data to estimate the light input. These tools help us reason about the information that is present in the neural representation, what information is lost, and the types of neural circuits that might extract information to make judgments about the scene.
